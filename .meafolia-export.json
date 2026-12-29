@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "repository": "MeaFolia/examples",
+  "sha256": {
+    "README.md": "772cd236162f7f9657bedf0427e29c154f075f006c52947203a5fc6dee3b4452",
+    "find-slots/expected.json": "db457332ac467ed4f1e2e0cc001310020281558ecee5eeed2a6ba36459505f82",
+    "find-slots/find_slots.py": "4514d32fa2f54b17c64e9a102e9e85324d16a219efcaac656672011f9aff2a55",
+    "find-slots/request.json": "5ee123e4f27074a6c17625f19ccb979dc7f1a51dc1ca23eb0b4a591f22fd3d39"
+  }
+}
