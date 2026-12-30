@@ -2,8 +2,9 @@
   "format": 1,
   "repository": "MeaFolia/examples",
   "sha256": {
-    "README.md": "9e49cd94baa3244ffc08d3e9902f78a36b25520eaf27267f12b172d88b5d2855",
-    "find-slots/HTTP.md": "95ec0b51680dbd7315d2efb7ea6a603e2d62ff5b9a7e51c7f3a23f7320e27c4d",
+    "LICENSE": "3ed21b7172fd844e73e683e2ac45c0da48331ca8aae09a4c2739bf83f5723e8e",
+    "README.md": "8e6cb9f00d82c83eb5f017f0513396c791350f731674d3dc8be13f7cef1b4ef9",
+    "find-slots/HTTP.md": "e93c489da7ad61439ba35d7053a13cd18f8bd530dbf94072a9d2bf22766951d4",
     "find-slots/discover.py": "765fc2c2b569da9ad5118e916b3d980846026583ab1bad8e6f3de334aea16eec",
     "find-slots/expected.json": "db457332ac467ed4f1e2e0cc001310020281558ecee5eeed2a6ba36459505f82",
     "find-slots/find_slots.py": "4514d32fa2f54b17c64e9a102e9e85324d16a219efcaac656672011f9aff2a55",
